@@ -92,6 +92,8 @@ The inspiration layer keeps human judgment separate from stable knowledge, while
 │       └── _TEMPLATE.md
 ├── outputs/
 │   └── README.md
+├── examples/
+│   └── README.md
 └── tools/
     ├── wiki_search.py
     └── wiki_stats.py
@@ -212,6 +214,21 @@ When an idea has enough support and direction, turn it into a sketch.
 
 Generate final artifacts from both stable wiki knowledge and human inspiration.
 
+## Example
+
+See [`examples/`](examples/) for a minimal end-to-end example:
+
+```text
+source summary -> concept -> idea -> connection -> sketch
+```
+
+It demonstrates the core distinction:
+
+- wiki stores stable knowledge
+- inspiration stores human judgment
+- connections explain how they relate
+- sketches prepare outputs
+
 ## Design Principle
 
 Do not mix stable knowledge and human intuition too early.
@@ -232,4 +249,3 @@ This project is based on Andrej Karpathy's LLM Wiki pattern:
 - <https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f>
 
 This is an extension, not a replacement. The main added concept is the **Inspiration Layer**.
-
